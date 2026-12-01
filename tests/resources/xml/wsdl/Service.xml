@@ -1,9 +1,9 @@
-<wsdl:service xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ssp="urn:x-simplesamlphp:namespace" name="MyService">
-  <ssp:Chunk>SomeChunk</ssp:Chunk>
-  <wsdl:port name="PortOne" binding="ssp:CustomBinding">
+<wsdl:service xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" name="MyService">
+  <ssp:Chunk xmlns:ssp="urn:x-simplesamlphp:namespace">SomeChunk</ssp:Chunk>
+  <wsdl:port xmlns:ssp="urn:x-simplesamlphp:namespace" name="PortOne" binding="ssp:CustomBinding">
     <ssp:Chunk>ChunkOne</ssp:Chunk>
   </wsdl:port>
-  <wsdl:port name="PortTwo" binding="ssp:CustomBinding">
+  <wsdl:port xmlns:ssp="urn:x-simplesamlphp:namespace" name="PortTwo" binding="ssp:CustomBinding">
     <ssp:Chunk>ChunkTwo</ssp:Chunk>
   </wsdl:port>
 </wsdl:service>
